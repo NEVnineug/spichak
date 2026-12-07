@@ -887,7 +887,9 @@ function notFound() {
 </div></div></section>`;
   // 404 використовує абсолютні шляхи, бо може відображатися з будь-якої глибини
   let html = layout({ title: 'Сторінку не знайдено — Spichak', desc: 'Сторінку не знайдено.', path: '404', body, noindex: true });
-  html = html.replace(/(href|src|srcset)="\.\/([^"]*)"/g, '$1="/$2"').replace(/data-root="\.\/"/, 'data-root="/"').replace(/, \.\/assets/g, ', /assets');
+  // BASE_PATH — для розміщення в підпапці (напр. GitHub Pages: BASE_PATH=/spichak/)
+  const BASE = (process.env.BASE_PATH || '/').replace(/\/?$/, '/');
+  html = html.replace(/(href|src|srcset)="\.\/([^"]*)"/g, `$1="${BASE}$2"`).replace(/data-root="\.\/"/, `data-root="${BASE}"`).replace(/, \.\/assets/g, `, ${BASE}assets`);
   pages.push(['404.html', html]);
 }
 
