@@ -1,0 +1,1921 @@
+{
+ "kuhni": [
+  {
+   "sm": "kuhni/00-sm.webp",
+   "lg": "kuhni/00-lg.webp",
+   "w": 900,
+   "h": 1600
+  },
+  {
+   "sm": "kuhni/01-sm.webp",
+   "lg": "kuhni/01-lg.webp",
+   "w": 900,
+   "h": 1600
+  },
+  {
+   "sm": "kuhni/02-sm.webp",
+   "lg": "kuhni/02-lg.webp",
+   "w": 900,
+   "h": 1600
+  },
+  {
+   "sm": "kuhni/03-sm.webp",
+   "lg": "kuhni/03-lg.webp",
+   "w": 900,
+   "h": 1600
+  },
+  {
+   "sm": "kuhni/04-sm.webp",
+   "lg": "kuhni/04-lg.webp",
+   "w": 900,
+   "h": 1600
+  },
+  {
+   "sm": "kuhni/05-sm.webp",
+   "lg": "kuhni/05-lg.webp",
+   "w": 900,
+   "h": 1600
+  },
+  {
+   "sm": "kuhni/06-sm.webp",
+   "lg": "kuhni/06-lg.webp",
+   "w": 900,
+   "h": 1600
+  },
+  {
+   "sm": "kuhni/07-sm.webp",
+   "lg": "kuhni/07-lg.webp",
+   "w": 900,
+   "h": 1600
+  },
+  {
+   "sm": "kuhni/08-sm.webp",
+   "lg": "kuhni/08-lg.webp",
+   "w": 900,
+   "h": 1600
+  },
+  {
+   "sm": "kuhni/09-sm.webp",
+   "lg": "kuhni/09-lg.webp",
+   "w": 900,
+   "h": 1600
+  },
+  {
+   "sm": "kuhni/10-sm.webp",
+   "lg": "kuhni/10-lg.webp",
+   "w": 900,
+   "h": 1600
+  },
+  {
+   "sm": "kuhni/11-sm.webp",
+   "lg": "kuhni/11-lg.webp",
+   "w": 900,
+   "h": 1600
+  },
+  {
+   "sm": "kuhni/12-sm.webp",
+   "lg": "kuhni/12-lg.webp",
+   "w": 900,
+   "h": 1600
+  },
+  {
+   "sm": "kuhni/13-sm.webp",
+   "lg": "kuhni/13-lg.webp",
+   "w": 900,
+   "h": 1600
+  },
+  {
+   "sm": "kuhni/14-sm.webp",
+   "lg": "kuhni/14-lg.webp",
+   "w": 900,
+   "h": 1600
+  },
+  {
+   "sm": "kuhni/15-sm.webp",
+   "lg": "kuhni/15-lg.webp",
+   "w": 900,
+   "h": 1600
+  },
+  {
+   "sm": "kuhni/16-sm.webp",
+   "lg": "kuhni/16-lg.webp",
+   "w": 900,
+   "h": 1600
+  },
+  {
+   "sm": "kuhni/17-sm.webp",
+   "lg": "kuhni/17-lg.webp",
+   "w": 900,
+   "h": 1600
+  },
+  {
+   "sm": "kuhni/18-sm.webp",
+   "lg": "kuhni/18-lg.webp",
+   "w": 900,
+   "h": 1600
+  },
+  {
+   "sm": "kuhni/19-sm.webp",
+   "lg": "kuhni/19-lg.webp",
+   "w": 900,
+   "h": 1600
+  },
+  {
+   "sm": "kuhni/20-sm.webp",
+   "lg": "kuhni/20-lg.webp",
+   "w": 900,
+   "h": 1600
+  },
+  {
+   "sm": "kuhni/21-sm.webp",
+   "lg": "kuhni/21-lg.webp",
+   "w": 900,
+   "h": 1600
+  },
+  {
+   "sm": "kuhni/22-sm.webp",
+   "lg": "kuhni/22-lg.webp",
+   "w": 900,
+   "h": 1600
+  },
+  {
+   "sm": "kuhni/23-sm.webp",
+   "lg": "kuhni/23-lg.webp",
+   "w": 960,
+   "h": 1280
+  }
+ ],
+ "kuhni-small": [
+  {
+   "sm": "kuhni-small/00-sm.webp",
+   "lg": "kuhni-small/00-lg.webp",
+   "w": 940,
+   "h": 640
+  },
+  {
+   "sm": "kuhni-small/01-sm.webp",
+   "lg": "kuhni-small/01-lg.webp",
+   "w": 940,
+   "h": 640
+  },
+  {
+   "sm": "kuhni-small/02-sm.webp",
+   "lg": "kuhni-small/02-lg.webp",
+   "w": 940,
+   "h": 640
+  },
+  {
+   "sm": "kuhni-small/03-sm.webp",
+   "lg": "kuhni-small/03-lg.webp",
+   "w": 940,
+   "h": 640
+  },
+  {
+   "sm": "kuhni-small/04-sm.webp",
+   "lg": "kuhni-small/04-lg.webp",
+   "w": 480,
+   "h": 640
+  },
+  {
+   "sm": "kuhni-small/05-sm.webp",
+   "lg": "kuhni-small/05-lg.webp",
+   "w": 1025,
+   "h": 640
+  }
+ ],
+ "kuhni-corner": [
+  {
+   "sm": "kuhni-corner/00-sm.webp",
+   "lg": "kuhni-corner/00-lg.webp",
+   "w": 360,
+   "h": 640
+  },
+  {
+   "sm": "kuhni-corner/01-sm.webp",
+   "lg": "kuhni-corner/01-lg.webp",
+   "w": 360,
+   "h": 640
+  },
+  {
+   "sm": "kuhni-corner/02-sm.webp",
+   "lg": "kuhni-corner/02-lg.webp",
+   "w": 853,
+   "h": 640
+  },
+  {
+   "sm": "kuhni-corner/03-sm.webp",
+   "lg": "kuhni-corner/03-lg.webp",
+   "w": 853,
+   "h": 640
+  },
+  {
+   "sm": "kuhni-corner/04-sm.webp",
+   "lg": "kuhni-corner/04-lg.webp",
+   "w": 853,
+   "h": 640
+  },
+  {
+   "sm": "kuhni-corner/05-sm.webp",
+   "lg": "kuhni-corner/05-lg.webp",
+   "w": 480,
+   "h": 640
+  }
+ ],
+ "kuhni-light": [
+  {
+   "sm": "kuhni-light/00-sm.webp",
+   "lg": "kuhni-light/00-lg.webp",
+   "w": 480,
+   "h": 640
+  },
+  {
+   "sm": "kuhni-light/01-sm.webp",
+   "lg": "kuhni-light/01-lg.webp",
+   "w": 480,
+   "h": 640
+  },
+  {
+   "sm": "kuhni-light/02-sm.webp",
+   "lg": "kuhni-light/02-lg.webp",
+   "w": 853,
+   "h": 640
+  },
+  {
+   "sm": "kuhni-light/03-sm.webp",
+   "lg": "kuhni-light/03-lg.webp",
+   "w": 853,
+   "h": 640
+  },
+  {
+   "sm": "kuhni-light/04-sm.webp",
+   "lg": "kuhni-light/04-lg.webp",
+   "w": 480,
+   "h": 640
+  },
+  {
+   "sm": "kuhni-light/05-sm.webp",
+   "lg": "kuhni-light/05-lg.webp",
+   "w": 853,
+   "h": 640
+  }
+ ],
+ "kuhni-classic": [
+  {
+   "sm": "kuhni-classic/00-sm.webp",
+   "lg": "kuhni-classic/00-lg.webp",
+   "w": 853,
+   "h": 640
+  },
+  {
+   "sm": "kuhni-classic/01-sm.webp",
+   "lg": "kuhni-classic/01-lg.webp",
+   "w": 1133,
+   "h": 640
+  },
+  {
+   "sm": "kuhni-classic/02-sm.webp",
+   "lg": "kuhni-classic/02-lg.webp",
+   "w": 853,
+   "h": 640
+  },
+  {
+   "sm": "kuhni-classic/03-sm.webp",
+   "lg": "kuhni-classic/03-lg.webp",
+   "w": 853,
+   "h": 640
+  },
+  {
+   "sm": "kuhni-classic/04-sm.webp",
+   "lg": "kuhni-classic/04-lg.webp",
+   "w": 853,
+   "h": 640
+  },
+  {
+   "sm": "kuhni-classic/05-sm.webp",
+   "lg": "kuhni-classic/05-lg.webp",
+   "w": 853,
+   "h": 640
+  }
+ ],
+ "kuhni-wood": [
+  {
+   "sm": "kuhni-wood/00-sm.webp",
+   "lg": "kuhni-wood/00-lg.webp",
+   "w": 853,
+   "h": 640
+  },
+  {
+   "sm": "kuhni-wood/01-sm.webp",
+   "lg": "kuhni-wood/01-lg.webp",
+   "w": 853,
+   "h": 640
+  },
+  {
+   "sm": "kuhni-wood/02-sm.webp",
+   "lg": "kuhni-wood/02-lg.webp",
+   "w": 480,
+   "h": 640
+  }
+ ],
+ "kuhni-gloss": [
+  {
+   "sm": "kuhni-gloss/00-sm.webp",
+   "lg": "kuhni-gloss/00-lg.webp",
+   "w": 851,
+   "h": 640
+  },
+  {
+   "sm": "kuhni-gloss/01-sm.webp",
+   "lg": "kuhni-gloss/01-lg.webp",
+   "w": 853,
+   "h": 640
+  },
+  {
+   "sm": "kuhni-gloss/02-sm.webp",
+   "lg": "kuhni-gloss/02-lg.webp",
+   "w": 512,
+   "h": 640
+  },
+  {
+   "sm": "kuhni-gloss/03-sm.webp",
+   "lg": "kuhni-gloss/03-lg.webp",
+   "w": 800,
+   "h": 490
+  },
+  {
+   "sm": "kuhni-gloss/04-sm.webp",
+   "lg": "kuhni-gloss/04-lg.webp",
+   "w": 450,
+   "h": 600
+  },
+  {
+   "sm": "kuhni-gloss/05-sm.webp",
+   "lg": "kuhni-gloss/05-lg.webp",
+   "w": 800,
+   "h": 600
+  }
+ ],
+ "kuhni-mdf": [],
+ "kuhni-plastic": [
+  {
+   "sm": "kuhni-plastic/00-sm.webp",
+   "lg": "kuhni-plastic/00-lg.webp",
+   "w": 853,
+   "h": 640
+  },
+  {
+   "sm": "kuhni-plastic/01-sm.webp",
+   "lg": "kuhni-plastic/01-lg.webp",
+   "w": 853,
+   "h": 640
+  },
+  {
+   "sm": "kuhni-plastic/02-sm.webp",
+   "lg": "kuhni-plastic/02-lg.webp",
+   "w": 853,
+   "h": 640
+  },
+  {
+   "sm": "kuhni-plastic/03-sm.webp",
+   "lg": "kuhni-plastic/03-lg.webp",
+   "w": 853,
+   "h": 640
+  }
+ ],
+ "kuhni-modern": [
+  {
+   "sm": "kuhni-modern/00-sm.webp",
+   "lg": "kuhni-modern/00-lg.webp",
+   "w": 853,
+   "h": 640
+  },
+  {
+   "sm": "kuhni-modern/01-sm.webp",
+   "lg": "kuhni-modern/01-lg.webp",
+   "w": 853,
+   "h": 640
+  },
+  {
+   "sm": "kuhni-modern/02-sm.webp",
+   "lg": "kuhni-modern/02-lg.webp",
+   "w": 853,
+   "h": 640
+  },
+  {
+   "sm": "kuhni-modern/03-sm.webp",
+   "lg": "kuhni-modern/03-lg.webp",
+   "w": 640,
+   "h": 640
+  },
+  {
+   "sm": "kuhni-modern/04-sm.webp",
+   "lg": "kuhni-modern/04-lg.webp",
+   "w": 853,
+   "h": 640
+  },
+  {
+   "sm": "kuhni-modern/05-sm.webp",
+   "lg": "kuhni-modern/05-lg.webp",
+   "w": 960,
+   "h": 636
+  }
+ ],
+ "kuhni-provence": [
+  {
+   "sm": "kuhni-provence/00-sm.webp",
+   "lg": "kuhni-provence/00-lg.webp",
+   "w": 853,
+   "h": 640
+  },
+  {
+   "sm": "kuhni-provence/01-sm.webp",
+   "lg": "kuhni-provence/01-lg.webp",
+   "w": 480,
+   "h": 640
+  }
+ ],
+ "shkafy": [
+  {
+   "sm": "shkafy/00-sm.webp",
+   "lg": "shkafy/00-lg.webp",
+   "w": 1280,
+   "h": 720
+  },
+  {
+   "sm": "shkafy/01-sm.webp",
+   "lg": "shkafy/01-lg.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "sm": "shkafy/02-sm.webp",
+   "lg": "shkafy/02-lg.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "sm": "shkafy/03-sm.webp",
+   "lg": "shkafy/03-lg.webp",
+   "w": 960,
+   "h": 1280
+  },
+  {
+   "sm": "shkafy/04-sm.webp",
+   "lg": "shkafy/04-lg.webp",
+   "w": 960,
+   "h": 1280
+  },
+  {
+   "sm": "shkafy/05-sm.webp",
+   "lg": "shkafy/05-lg.webp",
+   "w": 1080,
+   "h": 1440
+  },
+  {
+   "sm": "shkafy/06-sm.webp",
+   "lg": "shkafy/06-lg.webp",
+   "w": 1080,
+   "h": 1440
+  },
+  {
+   "sm": "shkafy/07-sm.webp",
+   "lg": "shkafy/07-lg.webp",
+   "w": 1080,
+   "h": 1440
+  },
+  {
+   "sm": "shkafy/08-sm.webp",
+   "lg": "shkafy/08-lg.webp",
+   "w": 1080,
+   "h": 1440
+  },
+  {
+   "sm": "shkafy/09-sm.webp",
+   "lg": "shkafy/09-lg.webp",
+   "w": 720,
+   "h": 1600
+  },
+  {
+   "sm": "shkafy/10-sm.webp",
+   "lg": "shkafy/10-lg.webp",
+   "w": 720,
+   "h": 1600
+  },
+  {
+   "sm": "shkafy/11-sm.webp",
+   "lg": "shkafy/11-lg.webp",
+   "w": 1080,
+   "h": 1440
+  },
+  {
+   "sm": "shkafy/12-sm.webp",
+   "lg": "shkafy/12-lg.webp",
+   "w": 1080,
+   "h": 810
+  },
+  {
+   "sm": "shkafy/13-sm.webp",
+   "lg": "shkafy/13-lg.webp",
+   "w": 1080,
+   "h": 1440
+  },
+  {
+   "sm": "shkafy/14-sm.webp",
+   "lg": "shkafy/14-lg.webp",
+   "w": 1080,
+   "h": 1440
+  },
+  {
+   "sm": "shkafy/15-sm.webp",
+   "lg": "shkafy/15-lg.webp",
+   "w": 1080,
+   "h": 1440
+  },
+  {
+   "sm": "shkafy/16-sm.webp",
+   "lg": "shkafy/16-lg.webp",
+   "w": 1080,
+   "h": 1440
+  },
+  {
+   "sm": "shkafy/17-sm.webp",
+   "lg": "shkafy/17-lg.webp",
+   "w": 1080,
+   "h": 1440
+  },
+  {
+   "sm": "shkafy/18-sm.webp",
+   "lg": "shkafy/18-lg.webp",
+   "w": 1080,
+   "h": 1440
+  },
+  {
+   "sm": "shkafy/19-sm.webp",
+   "lg": "shkafy/19-lg.webp",
+   "w": 1080,
+   "h": 1440
+  },
+  {
+   "sm": "shkafy/20-sm.webp",
+   "lg": "shkafy/20-lg.webp",
+   "w": 1080,
+   "h": 1440
+  },
+  {
+   "sm": "shkafy/21-sm.webp",
+   "lg": "shkafy/21-lg.webp",
+   "w": 1080,
+   "h": 810
+  },
+  {
+   "sm": "shkafy/22-sm.webp",
+   "lg": "shkafy/22-lg.webp",
+   "w": 1080,
+   "h": 810
+  },
+  {
+   "sm": "shkafy/23-sm.webp",
+   "lg": "shkafy/23-lg.webp",
+   "w": 1080,
+   "h": 1440
+  }
+ ],
+ "garderobnie": [
+  {
+   "sm": "garderobnie/00-sm.webp",
+   "lg": "garderobnie/00-lg.webp",
+   "w": 600,
+   "h": 400
+  },
+  {
+   "sm": "garderobnie/01-sm.webp",
+   "lg": "garderobnie/01-lg.webp",
+   "w": 1080,
+   "h": 1440
+  },
+  {
+   "sm": "garderobnie/02-sm.webp",
+   "lg": "garderobnie/02-lg.webp",
+   "w": 720,
+   "h": 960
+  },
+  {
+   "sm": "garderobnie/03-sm.webp",
+   "lg": "garderobnie/03-lg.webp",
+   "w": 720,
+   "h": 960
+  },
+  {
+   "sm": "garderobnie/04-sm.webp",
+   "lg": "garderobnie/04-lg.webp",
+   "w": 1080,
+   "h": 1350
+  },
+  {
+   "sm": "garderobnie/05-sm.webp",
+   "lg": "garderobnie/05-lg.webp",
+   "w": 720,
+   "h": 900
+  },
+  {
+   "sm": "garderobnie/06-sm.webp",
+   "lg": "garderobnie/06-lg.webp",
+   "w": 640,
+   "h": 800
+  },
+  {
+   "sm": "garderobnie/07-sm.webp",
+   "lg": "garderobnie/07-lg.webp",
+   "w": 737,
+   "h": 1600
+  },
+  {
+   "sm": "garderobnie/08-sm.webp",
+   "lg": "garderobnie/08-lg.webp",
+   "w": 1080,
+   "h": 1440
+  },
+  {
+   "sm": "garderobnie/09-sm.webp",
+   "lg": "garderobnie/09-lg.webp",
+   "w": 1080,
+   "h": 1440
+  },
+  {
+   "sm": "garderobnie/10-sm.webp",
+   "lg": "garderobnie/10-lg.webp",
+   "w": 1080,
+   "h": 1440
+  },
+  {
+   "sm": "garderobnie/11-sm.webp",
+   "lg": "garderobnie/11-lg.webp",
+   "w": 720,
+   "h": 960
+  },
+  {
+   "sm": "garderobnie/12-sm.webp",
+   "lg": "garderobnie/12-lg.webp",
+   "w": 720,
+   "h": 960
+  },
+  {
+   "sm": "garderobnie/13-sm.webp",
+   "lg": "garderobnie/13-lg.webp",
+   "w": 720,
+   "h": 960
+  },
+  {
+   "sm": "garderobnie/14-sm.webp",
+   "lg": "garderobnie/14-lg.webp",
+   "w": 720,
+   "h": 960
+  },
+  {
+   "sm": "garderobnie/15-sm.webp",
+   "lg": "garderobnie/15-lg.webp",
+   "w": 720,
+   "h": 960
+  },
+  {
+   "sm": "garderobnie/16-sm.webp",
+   "lg": "garderobnie/16-lg.webp",
+   "w": 1024,
+   "h": 1024
+  },
+  {
+   "sm": "garderobnie/17-sm.webp",
+   "lg": "garderobnie/17-lg.webp",
+   "w": 720,
+   "h": 960
+  },
+  {
+   "sm": "garderobnie/18-sm.webp",
+   "lg": "garderobnie/18-lg.webp",
+   "w": 960,
+   "h": 720
+  },
+  {
+   "sm": "garderobnie/19-sm.webp",
+   "lg": "garderobnie/19-lg.webp",
+   "w": 720,
+   "h": 960
+  },
+  {
+   "sm": "garderobnie/20-sm.webp",
+   "lg": "garderobnie/20-lg.webp",
+   "w": 720,
+   "h": 960
+  },
+  {
+   "sm": "garderobnie/21-sm.webp",
+   "lg": "garderobnie/21-lg.webp",
+   "w": 720,
+   "h": 960
+  },
+  {
+   "sm": "garderobnie/22-sm.webp",
+   "lg": "garderobnie/22-lg.webp",
+   "w": 960,
+   "h": 1280
+  },
+  {
+   "sm": "garderobnie/23-sm.webp",
+   "lg": "garderobnie/23-lg.webp",
+   "w": 960,
+   "h": 720
+  }
+ ],
+ "detskie": [
+  {
+   "sm": "detskie/00-sm.webp",
+   "lg": "detskie/00-lg.webp",
+   "w": 1280,
+   "h": 960
+  },
+  {
+   "sm": "detskie/01-sm.webp",
+   "lg": "detskie/01-lg.webp",
+   "w": 960,
+   "h": 1280
+  },
+  {
+   "sm": "detskie/02-sm.webp",
+   "lg": "detskie/02-lg.webp",
+   "w": 960,
+   "h": 1280
+  },
+  {
+   "sm": "detskie/03-sm.webp",
+   "lg": "detskie/03-lg.webp",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "sm": "detskie/04-sm.webp",
+   "lg": "detskie/04-lg.webp",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "sm": "detskie/05-sm.webp",
+   "lg": "detskie/05-lg.webp",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "sm": "detskie/06-sm.webp",
+   "lg": "detskie/06-lg.webp",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "sm": "detskie/07-sm.webp",
+   "lg": "detskie/07-lg.webp",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "sm": "detskie/08-sm.webp",
+   "lg": "detskie/08-lg.webp",
+   "w": 960,
+   "h": 1280
+  },
+  {
+   "sm": "detskie/09-sm.webp",
+   "lg": "detskie/09-lg.webp",
+   "w": 960,
+   "h": 1280
+  },
+  {
+   "sm": "detskie/10-sm.webp",
+   "lg": "detskie/10-lg.webp",
+   "w": 960,
+   "h": 1280
+  },
+  {
+   "sm": "detskie/11-sm.webp",
+   "lg": "detskie/11-lg.webp",
+   "w": 1280,
+   "h": 1600
+  },
+  {
+   "sm": "detskie/12-sm.webp",
+   "lg": "detskie/12-lg.webp",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "sm": "detskie/13-sm.webp",
+   "lg": "detskie/13-lg.webp",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "sm": "detskie/14-sm.webp",
+   "lg": "detskie/14-lg.webp",
+   "w": 1570,
+   "h": 1600
+  },
+  {
+   "sm": "detskie/15-sm.webp",
+   "lg": "detskie/15-lg.webp",
+   "w": 1600,
+   "h": 1414
+  },
+  {
+   "sm": "detskie/16-sm.webp",
+   "lg": "detskie/16-lg.webp",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "sm": "detskie/17-sm.webp",
+   "lg": "detskie/17-lg.webp",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "sm": "detskie/18-sm.webp",
+   "lg": "detskie/18-lg.webp",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "sm": "detskie/19-sm.webp",
+   "lg": "detskie/19-lg.webp",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "sm": "detskie/20-sm.webp",
+   "lg": "detskie/20-lg.webp",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "sm": "detskie/21-sm.webp",
+   "lg": "detskie/21-lg.webp",
+   "w": 1287,
+   "h": 1600
+  },
+  {
+   "sm": "detskie/22-sm.webp",
+   "lg": "detskie/22-lg.webp",
+   "w": 1287,
+   "h": 1600
+  },
+  {
+   "sm": "detskie/23-sm.webp",
+   "lg": "detskie/23-lg.webp",
+   "w": 1287,
+   "h": 1600
+  }
+ ],
+ "dveri": [
+  {
+   "sm": "dveri/00-sm.webp",
+   "lg": "dveri/00-lg.webp",
+   "w": 1200,
+   "h": 900
+  },
+  {
+   "sm": "dveri/01-sm.webp",
+   "lg": "dveri/01-lg.webp",
+   "w": 604,
+   "h": 403
+  },
+  {
+   "sm": "dveri/02-sm.webp",
+   "lg": "dveri/02-lg.webp",
+   "w": 1200,
+   "h": 800
+  },
+  {
+   "sm": "dveri/03-sm.webp",
+   "lg": "dveri/03-lg.webp",
+   "w": 859,
+   "h": 522
+  },
+  {
+   "sm": "dveri/04-sm.webp",
+   "lg": "dveri/04-lg.webp",
+   "w": 960,
+   "h": 540
+  },
+  {
+   "sm": "dveri/05-sm.webp",
+   "lg": "dveri/05-lg.webp",
+   "w": 800,
+   "h": 600
+  },
+  {
+   "sm": "dveri/06-sm.webp",
+   "lg": "dveri/06-lg.webp",
+   "w": 1200,
+   "h": 854
+  },
+  {
+   "sm": "dveri/07-sm.webp",
+   "lg": "dveri/07-lg.webp",
+   "w": 1200,
+   "h": 802
+  }
+ ],
+ "gostinaya": [
+  {
+   "sm": "gostinaya/00-sm.webp",
+   "lg": "gostinaya/00-lg.webp",
+   "w": 1280,
+   "h": 960
+  },
+  {
+   "sm": "gostinaya/01-sm.webp",
+   "lg": "gostinaya/01-lg.webp",
+   "w": 960,
+   "h": 720
+  },
+  {
+   "sm": "gostinaya/02-sm.webp",
+   "lg": "gostinaya/02-lg.webp",
+   "w": 960,
+   "h": 720
+  },
+  {
+   "sm": "gostinaya/03-sm.webp",
+   "lg": "gostinaya/03-lg.webp",
+   "w": 960,
+   "h": 720
+  },
+  {
+   "sm": "gostinaya/04-sm.webp",
+   "lg": "gostinaya/04-lg.webp",
+   "w": 960,
+   "h": 654
+  },
+  {
+   "sm": "gostinaya/05-sm.webp",
+   "lg": "gostinaya/05-lg.webp",
+   "w": 960,
+   "h": 840
+  },
+  {
+   "sm": "gostinaya/06-sm.webp",
+   "lg": "gostinaya/06-lg.webp",
+   "w": 960,
+   "h": 720
+  },
+  {
+   "sm": "gostinaya/07-sm.webp",
+   "lg": "gostinaya/07-lg.webp",
+   "w": 630,
+   "h": 522
+  },
+  {
+   "sm": "gostinaya/08-sm.webp",
+   "lg": "gostinaya/08-lg.webp",
+   "w": 960,
+   "h": 720
+  },
+  {
+   "sm": "gostinaya/09-sm.webp",
+   "lg": "gostinaya/09-lg.webp",
+   "w": 960,
+   "h": 1280
+  },
+  {
+   "sm": "gostinaya/10-sm.webp",
+   "lg": "gostinaya/10-lg.webp",
+   "w": 1024,
+   "h": 702
+  },
+  {
+   "sm": "gostinaya/11-sm.webp",
+   "lg": "gostinaya/11-lg.webp",
+   "w": 1280,
+   "h": 853
+  },
+  {
+   "sm": "gostinaya/12-sm.webp",
+   "lg": "gostinaya/12-lg.webp",
+   "w": 700,
+   "h": 467
+  },
+  {
+   "sm": "gostinaya/13-sm.webp",
+   "lg": "gostinaya/13-lg.webp",
+   "w": 1200,
+   "h": 827
+  },
+  {
+   "sm": "gostinaya/14-sm.webp",
+   "lg": "gostinaya/14-lg.webp",
+   "w": 1074,
+   "h": 664
+  },
+  {
+   "sm": "gostinaya/15-sm.webp",
+   "lg": "gostinaya/15-lg.webp",
+   "w": 640,
+   "h": 504
+  }
+ ],
+ "mebel-horeca": [
+  {
+   "sm": "mebel-horeca/00-sm.webp",
+   "lg": "mebel-horeca/00-lg.webp",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "sm": "mebel-horeca/01-sm.webp",
+   "lg": "mebel-horeca/01-lg.webp",
+   "w": 900,
+   "h": 1600
+  },
+  {
+   "sm": "mebel-horeca/02-sm.webp",
+   "lg": "mebel-horeca/02-lg.webp",
+   "w": 900,
+   "h": 1600
+  },
+  {
+   "sm": "mebel-horeca/03-sm.webp",
+   "lg": "mebel-horeca/03-lg.webp",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "sm": "mebel-horeca/04-sm.webp",
+   "lg": "mebel-horeca/04-lg.webp",
+   "w": 900,
+   "h": 1600
+  },
+  {
+   "sm": "mebel-horeca/05-sm.webp",
+   "lg": "mebel-horeca/05-lg.webp",
+   "w": 900,
+   "h": 1600
+  },
+  {
+   "sm": "mebel-horeca/06-sm.webp",
+   "lg": "mebel-horeca/06-lg.webp",
+   "w": 900,
+   "h": 1600
+  },
+  {
+   "sm": "mebel-horeca/07-sm.webp",
+   "lg": "mebel-horeca/07-lg.webp",
+   "w": 1200,
+   "h": 1600
+  }
+ ],
+ "shody": [
+  {
+   "sm": "shody/00-sm.webp",
+   "lg": "shody/00-lg.webp",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "sm": "shody/01-sm.webp",
+   "lg": "shody/01-lg.webp",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "sm": "shody/02-sm.webp",
+   "lg": "shody/02-lg.webp",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "sm": "shody/03-sm.webp",
+   "lg": "shody/03-lg.webp",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "sm": "shody/04-sm.webp",
+   "lg": "shody/04-lg.webp",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "sm": "shody/05-sm.webp",
+   "lg": "shody/05-lg.webp",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "sm": "shody/06-sm.webp",
+   "lg": "shody/06-lg.webp",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "sm": "shody/07-sm.webp",
+   "lg": "shody/07-lg.webp",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "sm": "shody/08-sm.webp",
+   "lg": "shody/08-lg.webp",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "sm": "shody/09-sm.webp",
+   "lg": "shody/09-lg.webp",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "sm": "shody/10-sm.webp",
+   "lg": "shody/10-lg.webp",
+   "w": 1200,
+   "h": 1600
+  }
+ ],
+ "loft-mebel-i-metallokonstrukczii": [
+  {
+   "sm": "loft-mebel-i-metallokonstrukczii/00-sm.webp",
+   "lg": "loft-mebel-i-metallokonstrukczii/00-lg.webp",
+   "w": 547,
+   "h": 824
+  },
+  {
+   "sm": "loft-mebel-i-metallokonstrukczii/01-sm.webp",
+   "lg": "loft-mebel-i-metallokonstrukczii/01-lg.webp",
+   "w": 713,
+   "h": 796
+  },
+  {
+   "sm": "loft-mebel-i-metallokonstrukczii/02-sm.webp",
+   "lg": "loft-mebel-i-metallokonstrukczii/02-lg.webp",
+   "w": 1034,
+   "h": 824
+  },
+  {
+   "sm": "loft-mebel-i-metallokonstrukczii/03-sm.webp",
+   "lg": "loft-mebel-i-metallokonstrukczii/03-lg.webp",
+   "w": 1084,
+   "h": 831
+  },
+  {
+   "sm": "loft-mebel-i-metallokonstrukczii/04-sm.webp",
+   "lg": "loft-mebel-i-metallokonstrukczii/04-lg.webp",
+   "w": 1200,
+   "h": 1456
+  },
+  {
+   "sm": "loft-mebel-i-metallokonstrukczii/05-sm.webp",
+   "lg": "loft-mebel-i-metallokonstrukczii/05-lg.webp",
+   "w": 1024,
+   "h": 768
+  },
+  {
+   "sm": "loft-mebel-i-metallokonstrukczii/06-sm.webp",
+   "lg": "loft-mebel-i-metallokonstrukczii/06-lg.webp",
+   "w": 564,
+   "h": 564
+  },
+  {
+   "sm": "loft-mebel-i-metallokonstrukczii/07-sm.webp",
+   "lg": "loft-mebel-i-metallokonstrukczii/07-lg.webp",
+   "w": 1050,
+   "h": 847
+  },
+  {
+   "sm": "loft-mebel-i-metallokonstrukczii/08-sm.webp",
+   "lg": "loft-mebel-i-metallokonstrukczii/08-lg.webp",
+   "w": 771,
+   "h": 1080
+  },
+  {
+   "sm": "loft-mebel-i-metallokonstrukczii/09-sm.webp",
+   "lg": "loft-mebel-i-metallokonstrukczii/09-lg.webp",
+   "w": 1600,
+   "h": 900
+  },
+  {
+   "sm": "loft-mebel-i-metallokonstrukczii/10-sm.webp",
+   "lg": "loft-mebel-i-metallokonstrukczii/10-lg.webp",
+   "w": 1600,
+   "h": 900
+  },
+  {
+   "sm": "loft-mebel-i-metallokonstrukczii/11-sm.webp",
+   "lg": "loft-mebel-i-metallokonstrukczii/11-lg.webp",
+   "w": 1600,
+   "h": 900
+  },
+  {
+   "sm": "loft-mebel-i-metallokonstrukczii/12-sm.webp",
+   "lg": "loft-mebel-i-metallokonstrukczii/12-lg.webp",
+   "w": 1600,
+   "h": 900
+  },
+  {
+   "sm": "loft-mebel-i-metallokonstrukczii/13-sm.webp",
+   "lg": "loft-mebel-i-metallokonstrukczii/13-lg.webp",
+   "w": 1600,
+   "h": 900
+  },
+  {
+   "sm": "loft-mebel-i-metallokonstrukczii/14-sm.webp",
+   "lg": "loft-mebel-i-metallokonstrukczii/14-lg.webp",
+   "w": 1600,
+   "h": 900
+  },
+  {
+   "sm": "loft-mebel-i-metallokonstrukczii/15-sm.webp",
+   "lg": "loft-mebel-i-metallokonstrukczii/15-lg.webp",
+   "w": 1046,
+   "h": 793
+  },
+  {
+   "sm": "loft-mebel-i-metallokonstrukczii/16-sm.webp",
+   "lg": "loft-mebel-i-metallokonstrukczii/16-lg.webp",
+   "w": 1600,
+   "h": 900
+  },
+  {
+   "sm": "loft-mebel-i-metallokonstrukczii/17-sm.webp",
+   "lg": "loft-mebel-i-metallokonstrukczii/17-lg.webp",
+   "w": 1503,
+   "h": 1308
+  },
+  {
+   "sm": "loft-mebel-i-metallokonstrukczii/18-sm.webp",
+   "lg": "loft-mebel-i-metallokonstrukczii/18-lg.webp",
+   "w": 1600,
+   "h": 900
+  },
+  {
+   "sm": "loft-mebel-i-metallokonstrukczii/19-sm.webp",
+   "lg": "loft-mebel-i-metallokonstrukczii/19-lg.webp",
+   "w": 1049,
+   "h": 906
+  }
+ ],
+ "parametricheskaya-mebel-i-paneli": [
+  {
+   "sm": "parametricheskaya-mebel-i-paneli/00-sm.webp",
+   "lg": "parametricheskaya-mebel-i-paneli/00-lg.webp",
+   "w": 960,
+   "h": 685
+  },
+  {
+   "sm": "parametricheskaya-mebel-i-paneli/01-sm.webp",
+   "lg": "parametricheskaya-mebel-i-paneli/01-lg.webp",
+   "w": 897,
+   "h": 501
+  },
+  {
+   "sm": "parametricheskaya-mebel-i-paneli/02-sm.webp",
+   "lg": "parametricheskaya-mebel-i-paneli/02-lg.webp",
+   "w": 1200,
+   "h": 1200
+  },
+  {
+   "sm": "parametricheskaya-mebel-i-paneli/03-sm.webp",
+   "lg": "parametricheskaya-mebel-i-paneli/03-lg.webp",
+   "w": 470,
+   "h": 350
+  },
+  {
+   "sm": "parametricheskaya-mebel-i-paneli/04-sm.webp",
+   "lg": "parametricheskaya-mebel-i-paneli/04-lg.webp",
+   "w": 960,
+   "h": 960
+  },
+  {
+   "sm": "parametricheskaya-mebel-i-paneli/05-sm.webp",
+   "lg": "parametricheskaya-mebel-i-paneli/05-lg.webp",
+   "w": 604,
+   "h": 403
+  },
+  {
+   "sm": "parametricheskaya-mebel-i-paneli/06-sm.webp",
+   "lg": "parametricheskaya-mebel-i-paneli/06-lg.webp",
+   "w": 800,
+   "h": 800
+  },
+  {
+   "sm": "parametricheskaya-mebel-i-paneli/07-sm.webp",
+   "lg": "parametricheskaya-mebel-i-paneli/07-lg.webp",
+   "w": 718,
+   "h": 478
+  },
+  {
+   "sm": "parametricheskaya-mebel-i-paneli/08-sm.webp",
+   "lg": "parametricheskaya-mebel-i-paneli/08-lg.webp",
+   "w": 644,
+   "h": 444
+  },
+  {
+   "sm": "parametricheskaya-mebel-i-paneli/09-sm.webp",
+   "lg": "parametricheskaya-mebel-i-paneli/09-lg.webp",
+   "w": 644,
+   "h": 363
+  },
+  {
+   "sm": "parametricheskaya-mebel-i-paneli/10-sm.webp",
+   "lg": "parametricheskaya-mebel-i-paneli/10-lg.webp",
+   "w": 644,
+   "h": 483
+  },
+  {
+   "sm": "parametricheskaya-mebel-i-paneli/11-sm.webp",
+   "lg": "parametricheskaya-mebel-i-paneli/11-lg.webp",
+   "w": 800,
+   "h": 1200
+  }
+ ],
+ "stol-kvarts": [
+  {
+   "sm": "stol-kvarts/00-sm.webp",
+   "lg": "stol-kvarts/00-lg.webp",
+   "w": 750,
+   "h": 549
+  },
+  {
+   "sm": "stol-kvarts/01-sm.webp",
+   "lg": "stol-kvarts/01-lg.webp",
+   "w": 750,
+   "h": 588
+  },
+  {
+   "sm": "stol-kvarts/02-sm.webp",
+   "lg": "stol-kvarts/02-lg.webp",
+   "w": 780,
+   "h": 519
+  },
+  {
+   "sm": "stol-kvarts/03-sm.webp",
+   "lg": "stol-kvarts/03-lg.webp",
+   "w": 750,
+   "h": 550
+  },
+  {
+   "sm": "stol-kvarts/04-sm.webp",
+   "lg": "stol-kvarts/04-lg.webp",
+   "w": 750,
+   "h": 524
+  },
+  {
+   "sm": "stol-kvarts/05-sm.webp",
+   "lg": "stol-kvarts/05-lg.webp",
+   "w": 750,
+   "h": 587
+  },
+  {
+   "sm": "stol-kvarts/06-sm.webp",
+   "lg": "stol-kvarts/06-lg.webp",
+   "w": 750,
+   "h": 544
+  },
+  {
+   "sm": "stol-kvarts/07-sm.webp",
+   "lg": "stol-kvarts/07-lg.webp",
+   "w": 750,
+   "h": 488
+  },
+  {
+   "sm": "stol-kvarts/08-sm.webp",
+   "lg": "stol-kvarts/08-lg.webp",
+   "w": 750,
+   "h": 580
+  },
+  {
+   "sm": "stol-kvarts/09-sm.webp",
+   "lg": "stol-kvarts/09-lg.webp",
+   "w": 750,
+   "h": 448
+  },
+  {
+   "sm": "stol-kvarts/10-sm.webp",
+   "lg": "stol-kvarts/10-lg.webp",
+   "w": 431,
+   "h": 640
+  },
+  {
+   "sm": "stol-kvarts/11-sm.webp",
+   "lg": "stol-kvarts/11-lg.webp",
+   "w": 750,
+   "h": 512
+  }
+ ],
+ "stol-acryl": [
+  {
+   "sm": "stol-acryl/00-sm.webp",
+   "lg": "stol-acryl/00-lg.webp",
+   "w": 766,
+   "h": 600
+  },
+  {
+   "sm": "stol-acryl/01-sm.webp",
+   "lg": "stol-acryl/01-lg.webp",
+   "w": 800,
+   "h": 598
+  },
+  {
+   "sm": "stol-acryl/02-sm.webp",
+   "lg": "stol-acryl/02-lg.webp",
+   "w": 800,
+   "h": 539
+  },
+  {
+   "sm": "stol-acryl/03-sm.webp",
+   "lg": "stol-acryl/03-lg.webp",
+   "w": 800,
+   "h": 511
+  },
+  {
+   "sm": "stol-acryl/04-sm.webp",
+   "lg": "stol-acryl/04-lg.webp",
+   "w": 800,
+   "h": 539
+  },
+  {
+   "sm": "stol-acryl/05-sm.webp",
+   "lg": "stol-acryl/05-lg.webp",
+   "w": 685,
+   "h": 600
+  },
+  {
+   "sm": "stol-acryl/06-sm.webp",
+   "lg": "stol-acryl/06-lg.webp",
+   "w": 800,
+   "h": 566
+  },
+  {
+   "sm": "stol-acryl/07-sm.webp",
+   "lg": "stol-acryl/07-lg.webp",
+   "w": 853,
+   "h": 640
+  },
+  {
+   "sm": "stol-acryl/08-sm.webp",
+   "lg": "stol-acryl/08-lg.webp",
+   "w": 900,
+   "h": 600
+  },
+  {
+   "sm": "stol-acryl/09-sm.webp",
+   "lg": "stol-acryl/09-lg.webp",
+   "w": 800,
+   "h": 533
+  },
+  {
+   "sm": "stol-acryl/10-sm.webp",
+   "lg": "stol-acryl/10-lg.webp",
+   "w": 817,
+   "h": 640
+  },
+  {
+   "sm": "stol-acryl/11-sm.webp",
+   "lg": "stol-acryl/11-lg.webp",
+   "w": 900,
+   "h": 632
+  }
+ ],
+ "fasad": [
+  {
+   "sm": "fasad/00-sm.webp",
+   "lg": "fasad/00-sm.webp",
+   "w": 150,
+   "h": 150
+  },
+  {
+   "sm": "fasad/01-sm.webp",
+   "lg": "fasad/01-sm.webp",
+   "w": 150,
+   "h": 150
+  },
+  {
+   "sm": "fasad/02-sm.webp",
+   "lg": "fasad/02-sm.webp",
+   "w": 150,
+   "h": 150
+  },
+  {
+   "sm": "fasad/03-sm.webp",
+   "lg": "fasad/03-sm.webp",
+   "w": 150,
+   "h": 150
+  },
+  {
+   "sm": "fasad/04-sm.webp",
+   "lg": "fasad/04-sm.webp",
+   "w": 150,
+   "h": 150
+  }
+ ],
+ "home": [
+  {
+   "sm": "home/00-sm.webp",
+   "lg": "home/00-lg.webp",
+   "w": 1492,
+   "h": 1016
+  },
+  {
+   "sm": "home/01-sm.webp",
+   "lg": "home/01-lg.webp",
+   "w": 1493,
+   "h": 1016
+  },
+  {
+   "sm": "home/02-sm.webp",
+   "lg": "home/02-lg.webp",
+   "w": 1492,
+   "h": 1016
+  },
+  {
+   "sm": "home/03-sm.webp",
+   "lg": "home/03-lg.webp",
+   "w": 1492,
+   "h": 1016
+  },
+  {
+   "sm": "home/04-sm.webp",
+   "lg": "home/04-lg.webp",
+   "w": 1493,
+   "h": 1016
+  },
+  {
+   "sm": "home/05-sm.webp",
+   "lg": "home/05-lg.webp",
+   "w": 1492,
+   "h": 1016
+  },
+  {
+   "sm": "home/06-sm.webp",
+   "lg": "home/06-lg.webp",
+   "w": 1492,
+   "h": 1016
+  },
+  {
+   "sm": "home/07-sm.webp",
+   "lg": "home/07-lg.webp",
+   "w": 1493,
+   "h": 1016
+  },
+  {
+   "sm": "home/08-sm.webp",
+   "lg": "home/08-lg.webp",
+   "w": 1492,
+   "h": 1016
+  },
+  {
+   "sm": "home/09-sm.webp",
+   "lg": "home/09-lg.webp",
+   "w": 1492,
+   "h": 1016
+  },
+  {
+   "sm": "home/10-sm.webp",
+   "lg": "home/10-lg.webp",
+   "w": 1493,
+   "h": 1016
+  },
+  {
+   "sm": "home/11-sm.webp",
+   "lg": "home/11-lg.webp",
+   "w": 1492,
+   "h": 1016
+  },
+  {
+   "sm": "home/12-sm.webp",
+   "lg": "home/12-lg.webp",
+   "w": 1492,
+   "h": 1016
+  },
+  {
+   "sm": "home/13-sm.webp",
+   "lg": "home/13-lg.webp",
+   "w": 1493,
+   "h": 1016
+  },
+  {
+   "sm": "home/14-sm.webp",
+   "lg": "home/14-lg.webp",
+   "w": 1492,
+   "h": 1016
+  }
+ ],
+ "covers": [
+  {
+   "sm": "covers/00-sm.webp",
+   "lg": "covers/00-lg.webp",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "sm": "covers/01-sm.webp",
+   "lg": "covers/01-lg.webp",
+   "w": 1600,
+   "h": 1135
+  },
+  {
+   "sm": "covers/02-sm.webp",
+   "lg": "covers/02-lg.webp",
+   "w": 1600,
+   "h": 1134
+  },
+  {
+   "sm": "covers/03-sm.webp",
+   "lg": "covers/03-lg.webp",
+   "w": 1600,
+   "h": 979
+  },
+  {
+   "sm": "covers/04-sm.webp",
+   "lg": "covers/04-lg.webp",
+   "w": 1024,
+   "h": 738
+  },
+  {
+   "sm": "covers/05-sm.webp",
+   "lg": "covers/05-lg.webp",
+   "w": 564,
+   "h": 752
+  },
+  {
+   "sm": "covers/06-sm.webp",
+   "lg": "covers/06-lg.webp",
+   "w": 1480,
+   "h": 1069
+  },
+  {
+   "sm": "covers/07-sm.webp",
+   "lg": "covers/07-lg.webp",
+   "w": 700,
+   "h": 466
+  },
+  {
+   "sm": "covers/08-sm.webp",
+   "lg": "covers/08-lg.webp",
+   "w": 1000,
+   "h": 667
+  },
+  {
+   "sm": "covers/09-sm.webp",
+   "lg": "covers/09-lg.webp",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "sm": "covers/10-sm.webp",
+   "lg": "covers/10-lg.webp",
+   "w": 1600,
+   "h": 1200
+  }
+ ],
+ "video": [
+  {
+   "sm": "video/00-sm.webp",
+   "lg": "video/00-lg.webp",
+   "w": 900,
+   "h": 506
+  },
+  {
+   "sm": "video/01-sm.webp",
+   "lg": "video/01-lg.webp",
+   "w": 900,
+   "h": 506
+  },
+  {
+   "sm": "video/02-sm.webp",
+   "lg": "video/02-lg.webp",
+   "w": 434,
+   "h": 407
+  },
+  {
+   "sm": "video/03-sm.webp",
+   "lg": "video/03-lg.webp",
+   "w": 692,
+   "h": 491
+  },
+  {
+   "sm": "video/04-sm.webp",
+   "lg": "video/04-lg.webp",
+   "w": 1163,
+   "h": 717
+  },
+  {
+   "sm": "video/05-sm.webp",
+   "lg": "video/05-lg.webp",
+   "w": 429,
+   "h": 360
+  },
+  {
+   "sm": "video/06-sm.webp",
+   "lg": "video/06-lg.webp",
+   "w": 432,
+   "h": 333
+  },
+  {
+   "sm": "video/07-sm.webp",
+   "lg": "video/07-lg.webp",
+   "w": 437,
+   "h": 386
+  },
+  {
+   "sm": "video/08-sm.webp",
+   "lg": "video/08-lg.webp",
+   "w": 716,
+   "h": 462
+  }
+ ],
+ "blog": [
+  {
+   "sm": "blog/00-sm.webp",
+   "lg": "blog/00-lg.webp",
+   "w": 564,
+   "h": 564
+  },
+  {
+   "sm": "blog/01-sm.webp",
+   "lg": "blog/01-lg.webp",
+   "w": 1200,
+   "h": 800
+  },
+  {
+   "sm": "blog/02-sm.webp",
+   "lg": "blog/02-lg.webp",
+   "w": 990,
+   "h": 660
+  },
+  {
+   "sm": "blog/03-sm.webp",
+   "lg": "blog/03-lg.webp",
+   "w": 1400,
+   "h": 934
+  },
+  {
+   "sm": "blog/04-sm.webp",
+   "lg": "blog/04-lg.webp",
+   "w": 1024,
+   "h": 720
+  },
+  {
+   "sm": "blog/05-sm.webp",
+   "lg": "blog/05-lg.webp",
+   "w": 850,
+   "h": 460
+  },
+  {
+   "sm": "blog/06-sm.webp",
+   "lg": "blog/06-lg.webp",
+   "w": 1200,
+   "h": 903
+  },
+  {
+   "sm": "blog/07-sm.webp",
+   "lg": "blog/07-lg.webp",
+   "w": 800,
+   "h": 509
+  },
+  {
+   "sm": "blog/08-sm.webp",
+   "lg": "blog/08-lg.webp",
+   "w": 655,
+   "h": 350
+  },
+  {
+   "sm": "blog/09-sm.webp",
+   "lg": "blog/09-lg.webp",
+   "w": 1024,
+   "h": 708
+  },
+  {
+   "sm": "blog/10-sm.webp",
+   "lg": "blog/10-lg.webp",
+   "w": 640,
+   "h": 478
+  },
+  {
+   "sm": "blog/11-sm.webp",
+   "lg": "blog/11-lg.webp",
+   "w": 525,
+   "h": 525
+  },
+  {
+   "sm": "blog/12-sm.webp",
+   "lg": "blog/12-lg.webp",
+   "w": 512,
+   "h": 409
+  },
+  {
+   "sm": "blog/13-sm.webp",
+   "lg": "blog/13-lg.webp",
+   "w": 1000,
+   "h": 668
+  },
+  {
+   "sm": "blog/14-sm.webp",
+   "lg": "blog/14-lg.webp",
+   "w": 600,
+   "h": 452
+  },
+  {
+   "sm": "blog/15-sm.webp",
+   "lg": "blog/15-lg.webp",
+   "w": 800,
+   "h": 530
+  },
+  {
+   "sm": "blog/16-sm.webp",
+   "lg": "blog/16-lg.webp",
+   "w": 600,
+   "h": 657
+  },
+  {
+   "sm": "blog/17-sm.webp",
+   "lg": "blog/17-lg.webp",
+   "w": 720,
+   "h": 720
+  },
+  {
+   "sm": "blog/18-sm.webp",
+   "lg": "blog/18-lg.webp",
+   "w": 800,
+   "h": 800
+  },
+  {
+   "sm": "blog/19-sm.webp",
+   "lg": "blog/19-lg.webp",
+   "w": 1399,
+   "h": 957
+  },
+  {
+   "sm": "blog/20-sm.webp",
+   "lg": "blog/20-lg.webp",
+   "w": 670,
+   "h": 539
+  },
+  {
+   "sm": "blog/21-sm.webp",
+   "lg": "blog/21-lg.webp",
+   "w": 960,
+   "h": 1280
+  },
+  {
+   "sm": "blog/22-sm.webp",
+   "lg": "blog/22-lg.webp",
+   "w": 990,
+   "h": 660
+  },
+  {
+   "sm": "blog/23-sm.webp",
+   "lg": "blog/23-lg.webp",
+   "w": 1200,
+   "h": 1200
+  },
+  {
+   "sm": "blog/24-sm.webp",
+   "lg": "blog/24-lg.webp",
+   "w": 720,
+   "h": 542
+  },
+  {
+   "sm": "blog/25-sm.webp",
+   "lg": "blog/25-lg.webp",
+   "w": 660,
+   "h": 347
+  },
+  {
+   "sm": "blog/26-sm.webp",
+   "lg": "blog/26-lg.webp",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "sm": "blog/27-sm.webp",
+   "lg": "blog/27-lg.webp",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "sm": "blog/28-sm.webp",
+   "lg": "blog/28-lg.webp",
+   "w": 650,
+   "h": 434
+  },
+  {
+   "sm": "blog/29-sm.webp",
+   "lg": "blog/29-lg.webp",
+   "w": 799,
+   "h": 544
+  },
+  {
+   "sm": "blog/30-sm.webp",
+   "lg": "blog/30-lg.webp",
+   "w": 1003,
+   "h": 726
+  }
+ ]
+}
