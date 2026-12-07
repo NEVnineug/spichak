@@ -637,7 +637,13 @@ textarea.input{min-height:7rem;resize:vertical;line-height:1.5}
   body{font-size:1rem;padding-bottom:68px}
   .header__phone{display:none}
   .header__actions .btn{display:none}
-  .announce{font-size:.82rem}
+  .announce{font-size:.78rem;line-height:1.35}
+  .announce .container{min-height:0;padding-block:.5rem;gap:.15rem .4rem}
+  .hero h1{font-size:2.15rem;margin-block:.9rem 1rem}
+  .hero__lead{font-size:1rem}
+  .hero__pick{margin-top:1.4rem}
+  .hero__pick-label span{display:none}
+  .hero__grid{padding-top:1.75rem}
   .hero__visual{aspect-ratio:1/1}
   .hero__img--a{inset:0 14% 18% 0}
   .hero__img--b{width:50%}
