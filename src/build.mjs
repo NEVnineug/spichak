@@ -880,11 +880,68 @@ function privacy() {
 function notFound() {
   DEPTH = 0;
   const body = `
-<section class="section"><div class="container nf"><div style="display:grid;gap:1.25rem;justify-items:center">
-  <b>404</b><h1 style="font-size:var(--fs-h2)">Такої сторінки немає</h1>
-  <p class="muted" style="max-width:32rem">Можливо, сторінку перенесли під час оновлення сайту. Перейдіть до каталогу або розрахуйте вартість ваших меблів.</p>
-  <div style="display:flex;gap:.75rem;flex-wrap:wrap;justify-content:center"><a class="btn" href="${u('')}">На головну</a><a class="btn btn--ghost" href="${u('ua/form/')}">Розрахувати вартість</a></div>
-</div></div></section>`;
+<style>
+.sp404{position:relative;isolation:isolate;overflow:hidden;padding-block:clamp(2.5rem,1.5rem + 4vw,5rem) clamp(3.5rem,2rem + 5vw,6.5rem);text-align:center}
+.sp404__in{display:grid;justify-items:center;gap:1.15rem}
+.sp404__stage{position:relative;width:min(600px,100%);margin-bottom:.25rem}
+.sp404__stage::before{content:"";position:absolute;inset:-6% -4% 2%;z-index:-1;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:24px 24px;-webkit-mask-image:radial-gradient(closest-side,#000 35%,transparent);mask-image:radial-gradient(closest-side,#000 35%,transparent);opacity:.75}
+.sp404__stage svg{display:block;width:100%;height:auto;overflow:visible}
+.sp404__num{font-family:var(--f-display);font-weight:800;font-size:236px;letter-spacing:-.04em;fill:var(--graphite)}
+.sp404__door{animation:sp404Door 7s var(--ease) infinite;transform:translateX(72px)}
+.sp404__hanger{transform-box:view-box;animation:sp404Swing 3.4s ease-in-out infinite}
+.sp404__hanger--a{transform-origin:246px 108px}
+.sp404__hanger--b{transform-origin:304px 108px;animation-delay:-1.3s;animation-duration:3.9s}
+.sp404__dim{fill:none;stroke:var(--muted-2);stroke-width:1.2}
+.sp404__dimtxt{font-family:var(--f-display);font-weight:700;font-size:13px;letter-spacing:.06em;fill:var(--red-text)}
+.sp404 h1{font-size:var(--fs-h2);max-width:20ch}
+.sp404 h1 span{color:var(--red-text)}
+.sp404__txt{max-width:36rem;color:var(--muted);font-size:var(--fs-lead)}
+.sp404__cta{display:flex;flex-wrap:wrap;justify-content:center;gap:.75rem;margin-top:.35rem}
+.sp404__label{margin-top:1.4rem}
+.sp404__chips{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;max-width:780px}
+.sp404__call{display:flex;align-items:center;gap:1rem;margin-top:1.6rem;padding:1rem 1.35rem 1rem 1rem;text-align:left;border-radius:var(--r-l);background:var(--white);border:1px solid var(--line);box-shadow:var(--shadow-1);transition:transform .25s var(--ease),box-shadow .25s var(--ease)}
+.sp404__call:hover{transform:translateY(-2px);box-shadow:var(--shadow-2)}
+.sp404__call-ic{display:grid;place-items:center;flex:none;width:3rem;height:3rem;border-radius:var(--r-m);background:var(--red-soft);color:var(--red-text)}
+.sp404__call-ic .i{width:1.4rem;height:1.4rem}
+.sp404__call strong{display:block;font-family:var(--f-display);font-size:1.25rem;letter-spacing:-.01em}
+.sp404__call strong b{color:var(--red-text)}
+.sp404__call small{display:block;color:var(--muted);font-size:.9rem;line-height:1.4}
+@keyframes sp404Door{0%,8%{transform:translateX(0)}22%,78%{transform:translateX(72px)}92%,100%{transform:translateX(0)}}
+@keyframes sp404Swing{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+@media (max-width:560px){.sp404__cta .btn{flex:1 1 100%}.sp404__call{width:100%}}
+@media (prefers-reduced-motion:reduce){.sp404 *{animation:none!important;transition:none!important}.sp404__door{transform:translateX(72px)}}
+</style>
+<section class="sp404" aria-labelledby="h1"><div class="container sp404__in">
+  <div class="sp404__stage"><svg viewBox="0 0 560 320" aria-hidden="true" focusable="false">
+    <ellipse cx="280" cy="298" rx="230" ry="9" fill="#1A1A1A" opacity=".07"/>
+    <text class="sp404__num" x="106" y="284" text-anchor="middle">4</text>
+    <text class="sp404__num" x="454" y="284" text-anchor="middle">4</text>
+    <g class="sp404__dim"><path d="M204 44h152M204 37v14M356 37v14"/><path d="M204 44l8-3v6zM356 44l-8-3v6z" fill="#6E6A64" stroke="none"/></g>
+    <rect x="262" y="34" width="36" height="18" fill="#F4F2EE"/>
+    <text class="sp404__dimtxt" x="280" y="48" text-anchor="middle">404</text>
+    <rect x="200" y="58" width="160" height="230" rx="3" fill="#fff" stroke="#2F2F2F" stroke-width="3"/>
+    <rect x="208" y="66" width="144" height="206" fill="#ECE9E3"/>
+    <path d="M208 98h144" stroke="#DEDAD3" stroke-width="4"/>
+    <path d="M212 108h136" stroke="#8C877F" stroke-width="3" stroke-linecap="round"/>
+    <g class="sp404__hanger sp404__hanger--a" fill="none" stroke="#5D5A55" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M246 108c0-4 4-5 4-8.5a4 4 0 0 0-8 0"/><path d="M246 112l-22 14h44z"/></g>
+    <g class="sp404__hanger sp404__hanger--b" fill="none" stroke="#5D5A55" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M304 108c0-4 4-5 4-8.5a4 4 0 0 0-8 0"/><path d="M304 112l-22 14h44z"/></g>
+    <rect x="212" y="232" width="136" height="18" rx="2" fill="#fff" stroke="#DEDAD3"/>
+    <rect x="212" y="252" width="136" height="18" rx="2" fill="#fff" stroke="#DEDAD3"/>
+    <path d="M270 241h20M270 261h20" stroke="#8C877F" stroke-width="2.5" stroke-linecap="round"/>
+    <g><rect x="280" y="66" width="72" height="206" fill="#DCE1E4"/><path d="M292 66l-12 22M320 66l-40 72M352 92l-72 130M352 150l-46 82" stroke="#fff" stroke-opacity=".75" stroke-width="5"/><rect x="280" y="66" width="72" height="206" fill="none" stroke="#B9BEC1" stroke-width="2"/></g>
+    <g class="sp404__door"><rect x="208" y="66" width="72" height="206" fill="#2F2F2F"/><rect x="214" y="72" width="60" height="194" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="1.5"/><rect x="268" y="140" width="4" height="58" rx="2" fill="#E30613"/></g>
+    <rect x="200" y="272" width="160" height="16" fill="#2F2F2F"/>
+    <rect x="200" y="58" width="160" height="8" fill="#2F2F2F"/>
+    <g transform="translate(372 294) rotate(-9)"><rect x="0" y="-4" width="76" height="8" rx="1.5" fill="#E30613"/><path d="M76-4l14 4-14 4z" fill="#E8D2B0"/><path d="M86-1.2l4 1.2-4 1.2z" fill="#2F2F2F"/></g>
+  </svg></div>
+  <p class="eyebrow">Помилка 404</p>
+  <h1 id="h1">Зазирнули в шафу — <span>а сторінки тут немає</span></h1>
+  <p class="sp404__txt">Можливо, сторінку перенесли під час оновлення сайту або в посиланні закралася помилка. Меблі, які ви шукали, на місці — оберіть розділ або розрахуйте вартість своїх.</p>
+  <div class="sp404__cta"><a class="btn btn--lg" href="${u('')}">На головну ${btnArrow}</a><a class="btn btn--lg btn--ghost" href="${u('ua/form/')}">${icon('calc')} Розрахувати вартість</a></div>
+  <p class="eyebrow sp404__label">Популярні розділи</p>
+  <nav class="sp404__chips" aria-label="Популярні розділи">${['kuhni', 'shkafy', 'garderobnie', 'detskie', 'gostinaya', 'dveri'].map(s => `<a class="chip" href="${u(catUrl(s))}">${catBySlug[s].nav}</a>`).join('')}<a class="chip" href="${u('ua/portfolio/')}">Портфоліо</a><a class="chip" href="${u('ua/blog/')}">Блог</a></nav>
+  <a class="sp404__call" href="${telHref(SITE.mainPhone.tel)}"><span class="sp404__call-ic">${icon('phone')}</span><span><strong>${SITE.mainPhone.label.replace('404', '<b>404</b>')}</strong><small>Єдине 404 на сайті, яке варто запам’ятати. ${SITE.hours}</small></span></a>
+</div></section>`;
   // 404 використовує абсолютні шляхи, бо може відображатися з будь-якої глибини
   let html = layout({ title: 'Сторінку не знайдено — Spichak', desc: 'Сторінку не знайдено.', path: '404', body, noindex: true });
   // BASE_PATH — для розміщення в підпапці (напр. GitHub Pages: BASE_PATH=/spichak/)
